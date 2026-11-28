@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Nav from "./Nav";
 import { Button } from "./ui/button";
+import MobileNav from "./MobileNav"
 
 const Header = () => {
   return (
@@ -15,12 +16,12 @@ const Header = () => {
         <div className="hidden xl:flex items-center gap-8">
           <Nav />
           <Link href="/contact">
-            <Button className="text-white bg-accent-foreground">Hire Me</Button>
+            <Button>Hire Me</Button>
           </Link>
         </div>
         {/* Mobile nav */}
         <div className="xl:hidden">
-            Mobile nav
+            <MobileNav />
         </div>
       </div>
     </header>
